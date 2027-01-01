@@ -12,7 +12,7 @@
 schema_version: 1
 
 context:
-  version: "1.12.0"
+  version: "1.14.2"
 
 package:
   name: gftl-shared
@@ -20,7 +20,7 @@ package:
 
 source:
   url: https://github.com/Goddard-Fortran-Ecosystem/gFTL-shared/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 38f0353c4d53d474db9d6b301223c2848ac19e5e8c83b136d4c03605ac4bd768
+  sha256: 2bda0492d1042b6bf396c7a3b93f69a089e673f02e2cd3f56a1ff67bf0a81992
 
 build:
   number: 0
